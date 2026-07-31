@@ -3,18 +3,18 @@ import PropertySection from "./PropertySection";
 
 const Hero = () => {
   return (
-    <section
-  className="relative overflow-hidden h-[calc(100vh-40px)] px-14 flex flex-col"
-  style={{
-    background:
-      "radial-gradient(circle at left bottom, #FFD9A8 0%, #FFF0D8 35%, #FFFFFF 75%)",
+        <section
+          className="relative overflow-hidden h-[calc(100vh-40px)] px-14 flex flex-col"
+          style={{
+            background:
+            "radial-gradient(circle at left bottom, #FFD9A8 0%, #FFF0D8 35%, #FFFFFF 75%)",
   }}
 >
 
-      {/* Upper Part */}
+      
       <div className="flex justify-between flex-1">
 
-        {/* Left */}
+  
         <div className="max-w-xl">
 
           <h2 className="text-3xl mt-8 font-bold leading-tight text-black">
@@ -61,7 +61,7 @@ const Hero = () => {
 
         </div>
 
-        {/* Right */}
+      
         <div className="relative w-[60%] flex justify-center">
 
           <SearchCard />
@@ -70,7 +70,7 @@ const Hero = () => {
 
       </div>
 
-      {/* Bottom Section */}
+    
       <div className="h-40">
         <PropertySection />
       </div>

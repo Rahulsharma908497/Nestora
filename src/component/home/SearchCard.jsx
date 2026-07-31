@@ -3,7 +3,7 @@ const SearchCard = () => {
   return (
     <div className="w-150 mr-1">
 
-      {/* Top Tabs */}
+      
       <div style={{ backgroundColor: 'linear-gradient(90deg,#24C6C8,#2BB9C4)' }} className="flex items-center mt-10 text-sm rounded-t-3xl h-8 border-b border-gray-200">
 
         <button className="h-full px-8 cursor-pointer font-semibold border-b-[3px] border-blue-600">
@@ -27,7 +27,6 @@ const SearchCard = () => {
 
       </div>
 
-      {/* Bottom Search */}
       <div className="flex items-center h-9 shadow-[0_10px_60px_rgba(0,0,0,0.12)]
 border border-white/80">
 

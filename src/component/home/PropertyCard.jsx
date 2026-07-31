@@ -5,7 +5,7 @@ const PropertyCard = ({ title, image }) => {
       shadow-md hover:shadow-xl transition-all duration-300
       cursor-pointer hover:-translate-y-1"
     >
-      {/* Image */}
+      
       <div className="h-25 overflow-hidden">
         <img
           src={image}
@@ -14,7 +14,7 @@ const PropertyCard = ({ title, image }) => {
         />
       </div>
 
-      {/* Title */}
+      
       <div className="p-2">
         <h3 className="text-xs font-semibold text-gray-800 hover:text-gray-600 transition-colors duration-300">
           {title}
