@@ -1,12 +1,12 @@
 const PropertyCard = ({ title, image }) => {
   return (
     <div
-      className="min-w-40 bg-white rounded-2xl overflow-hidden
+      className="bg-white min-w-50 w-58 shrink-0 rounded-t-2xl overflow-hidden
       shadow-md hover:shadow-xl transition-all duration-300
       cursor-pointer hover:-translate-y-1"
     >
       
-      <div className="h-25 overflow-hidden">
+      <div className="h-36 overflow-hidden">
         <img
           src={image}
           alt={title}
@@ -15,7 +15,7 @@ const PropertyCard = ({ title, image }) => {
       </div>
 
       
-      <div className="p-2">
+      <div className="p-4">
         <h3 className="text-xs font-semibold text-gray-800 hover:text-gray-600 transition-colors duration-300">
           {title}
         </h3>
