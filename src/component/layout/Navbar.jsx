@@ -1,48 +1,57 @@
 const Navbar = () => {
   return (
-    <nav className="w-full h-16 flex items-center px-14 bg-black text-white">
+    <nav className="w-full h-14 flex items-center px-14 bg-black text-white absolute z-10 border-b border-white/10">
 
       {/* Logo */}
-      <h1 className="text-4xl font-bold">
+      <h1 className="text-4xl font-bold tracking-tight">
         Nestora
+        <span className="text-cyan-400">.</span>
       </h1>
 
       <div className="flex items-center justify-between w-full">
 
         {/* Navigation */}
-        <ul className="flex ml-10 items-center text-lg gap-8">
+        <ul className="flex ml-16 items-center text-sm gap-8">
 
-          <li className="flex items-center gap-1 cursor-pointer hover:text-cyan-400 transition-colors duration-300">
+          <li className="cursor-pointer text-cyan-400 transition-colors duration-300">
+            Home
+          </li>
+
+          <li className="cursor-pointer hover:text-cyan-400 transition-colors duration-300">
+            Services
+          </li>
+
+          <li className="cursor-pointer hover:text-cyan-400 transition-colors duration-300">
             Buy
-            <i className="ri-arrow-down-s-line"></i>
           </li>
 
-          <li className="flex items-center gap-1 cursor-pointer hover:text-cyan-400 transition-colors duration-300">
+          <li className="cursor-pointer hover:text-cyan-400 transition-colors duration-300">
             Rent
-            <i className="ri-arrow-down-s-line"></i>
           </li>
 
-          <li className="flex items-center gap-1 cursor-pointer hover:text-cyan-400 transition-colors duration-300">
+          <li className="cursor-pointer hover:text-cyan-400 transition-colors duration-300">
             Sell
-            <i className="ri-arrow-down-s-line"></i>
           </li>
 
-          <li className="flex items-center gap-1 cursor-pointer hover:text-cyan-400 transition-colors duration-300">
+          <li className="cursor-pointer hover:text-cyan-400 transition-colors duration-300">
             Contact
-            <i className="ri-arrow-down-s-line"></i>
           </li>
 
         </ul>
 
         {/* Buttons */}
-        <div className="flex items-center gap-3 font-semibold text-sm">
+        <div className="flex items-center gap-4 font-semibold">
 
-          <button className="bg-white w-16 h-7  rounded-md ease-in-out text-slate-700 cursor-pointer hover:bg-slate-200 hover:text-slate-900 transition-all duration-300 active:scale-95">
+          <button className="text-sm cursor-pointer text-white/70 hover:text-white transition-colors duration-300">
+            Help
+          </button>
+
+          <button className="text-sm cursor-pointer text-white border border-white/30 px-5 py-2 rounded-full hover:bg-white hover:text-black hover:border-white transition-all duration-300">
             Sign in
           </button>
 
-          <button className="w-18 h-8 text-sm text-white rounded-xl bg-linear-to-r from-indigo-600 to-violet-600 transition-all duration-300 ease-in-out hover:from-indigo-500 hover:to-violet-500 hover:shadow-lg hover:shadow-indigo-500/20 active:scale-95">
-            Sign up
+          <button className="text-sm font-light text-white cursor-pointer hover:text-cyan-400 transition-colors duration-300">
+            <i className="ri-menu-line text-xl"></i>
           </button>
 
         </div>
